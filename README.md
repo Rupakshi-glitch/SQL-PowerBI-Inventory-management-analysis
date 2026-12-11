@@ -88,11 +88,10 @@ These thresholds are used as analytical indicators for this project.
 
 ## 📷 Dashboard Preview
 
-*Add your Power BI dashboard screenshots here.*
-
-Example:
-
-`![Inventory Dashboard](Screenshots/Dashboard_Overview.png)`
+Screenshot_Inventory Management.png
+Screenshot _ Stock Analysis.png
+Screenshot _ Inventory Value.png
+Screenshot_Factory View.png
 
 ## 💡 Key Learning Outcomes
 
