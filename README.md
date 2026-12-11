@@ -88,8 +88,6 @@ These thresholds are used as analytical indicators for this project.
 
 ## 📷 Dashboard Preview
 
-## 📸 Dashboard Preview
-
 ### 1. Inventory Management Dashboard
 ![Inventory Management Dashboard](Screenshots/Screenshot%20Inventory%20Management.png)
 
