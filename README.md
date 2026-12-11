@@ -88,10 +88,19 @@ These thresholds are used as analytical indicators for this project.
 
 ## 📷 Dashboard Preview
 
-Screenshot_Inventory Management.png
-Screenshot _ Stock Analysis.png
-Screenshot _ Inventory Value.png
-Screenshot_Factory View.png
+## 📸 Dashboard Preview
+
+### 1. Inventory Management Dashboard
+![Inventory Management Dashboard](Screenshots/Screenshot%20Inventory%20Management.png)
+
+### 2. Stock Analysis
+![Stock Analysis](Screenshots/Screenshot%20-%20Stock%20Analysis.png)
+
+### 3. Inventory Value Analysis
+![Inventory Value Analysis](Screenshots/Screenshot%20-%20Inventory%20Value.png)
+
+### 4. Factory View
+![Factory View](Screenshots/Screenshot_Factory%20View.png)
 
 ## 💡 Key Learning Outcomes
 
