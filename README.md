@@ -110,26 +110,6 @@ These thresholds are used as analytical indicators for this project.
 - Building interactive dashboards for business analysis.
 - Translating inventory data into actionable business insights.
 
-## 📁 Project Structure
-
-```text
-Inventory-Management-Analysis/
-│
-├── SQL/
-│   ├── Create_Tables.sql
-│   ├── Insert_Data.sql
-│   └── Create_Views.sql
-│
-├── PowerBI/
-│   └── Inventory_Management_Dashboard.pbix
-│
-├── Screenshots/
-│   ├── Dashboard_Overview.png
-│   └── Product_Analysis.png
-│
-└── README.md
-```
-
 ## 👩‍💻 Author
 
 **Rupakshi Mathur**
