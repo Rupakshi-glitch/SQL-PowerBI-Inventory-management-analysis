@@ -86,19 +86,19 @@ A DAX-based classification was developed to monitor inventory health.
 
 These thresholds are used as analytical indicators for this project.
 
-# 📷 Dashboard Preview
+## 📸 Dashboard Preview
 
 ### 1. Inventory Management Dashboard
-![Inventory Management Dashboard](Screenshots/Screenshot%20Inventory%20Management.png)
+![Inventory Management Dashboard](Screenshot_Inventory%20Management.png)
 
 ### 2. Stock Analysis
-![Stock Analysis](Screenshots/Screenshot%20-%20Stock%20Analysis.png)
+![Stock Analysis](Screenshot%20_%20Stock%20Analysis.png)
 
 ### 3. Inventory Value Analysis
-![Inventory Value Analysis](Screenshots/Screenshot%20-%20Inventory%20Value.png)
+![Inventory Value Analysis](Screenshot%20_%20Inventory%20Value.png)
 
 ### 4. Factory View
-![Factory View](Screenshots/Screenshot_Factory%20View.png)
+![Factory View](Screenshot_Factory%20View.png)
 
 ## 💡 Key Learning Outcomes
 
